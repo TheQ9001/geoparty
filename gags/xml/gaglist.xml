@@ -2,422 +2,422 @@
 <Gags>
     <Gag>
         <GagId>0</GagId>
-        <Category>Category 3</Category>
+        <Category>Deja Vu</Category>
         <PointValue>100</PointValue>
-        <gagType>gags/html/question.html</gagType>
-        <JsFile>gags/js/question.js</JsFile>
-        <ControlType>widgets/html/buzzer.html</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "What's the deal with airline food?", "Answer": "It flies right through you."}]]></GagData>
-        <GagHandler>question</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>1</GagId>
-        <Category>Juggling Simulator</Category>
-        <PointValue>400</PointValue>
         <gagType>gags/html/imagequestion.html</gagType>
         <JsFile>gags/js/question.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Whats the name given to this juggling pattern? <br/><span class = 'delete-at-gag-state-1'>_________</span>", "Answer": "Dodgeball.", "Image": "static/images/dodgeball.gif"}]]></GagData>
+        <GagData><![CDATA[{ "Question": "Whats the name given to this juggling pattern? <br/><span class = 'delete-at-gag-state-1'>_ ___'_ __ ____ _______</span>", "Answer": "I can't do this any more.", "Image": "static/images/I cant do this anymore.gif"}]]></GagData>
+        <GagHandler>imagequestion</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>1</GagId>
+        <Category>Deja Vu</Category>
+        <PointValue>200</PointValue>
+        <gagType>gags/html/imagequestion.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "What is this effect called?", "Answer": "Poo Hair.", "Image": "static/images/poohair.png"}]]></GagData>
         <GagHandler>imagequestion</GagHandler>
         <IsHidden>false</IsHidden>
     </Gag>
     <Gag>
         <GagId>2</GagId>
-        <Category>Juggling Simulator</Category>
-        <PointValue>500</PointValue>
-        <gagType>gags/html/imagequestion.html</gagType>
-        <JsFile>gags/js/question.js</JsFile>
+        <Category>Deja Vu</Category>
+        <PointValue>300</PointValue>
+        <gagType>gags/html/train jumpscare.html</gagType>
+        <JsFile>gags/js/train jumpscare.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Whats the name given to this juggling pattern? <br/><span class = 'delete-at-gag-state-1'>_____ __ ____ __ _________ ____ ____</span>", "Answer": "Maybe it will be different this time.", "Image": "static/images/maybe it will be different this time.gif"}]]></GagData>
+        <GagData><![CDATA[{ "Question": "Before engines, trains were powered by what?", "Answer": "Horses", "Image": "static/images/horse.jpg" }]]></GagData>
         <GagHandler>imagequestion</GagHandler>
         <IsHidden>false</IsHidden>
     </Gag>
     <Gag>
         <GagId>3</GagId>
-        <Category>Juggling Simulator</Category>
+        <Category>Deja Vu</Category>
+        <PointValue>400</PointValue>
+        <gagType>gags/html/question.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "According to Sun Zhu, why is this category here?", "Answer": "The supreme art of war is to subdue the enemy without fighting -Sun Tzu, the art of war. </br> Because I am lazy."}]]></GagData>
+        <GagHandler>question</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>4</GagId>
+        <Category>Deja Vu</Category>
+        <PointValue>500</PointValue>
+        <gagType>gags/html/double geo party image.html</gagType>
+        <JsFile>gags/js/double question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "Whose facial hair is this?", "Answer": "The carpet in my room", "Daily": "Daily Stubble", "Image": "static/images/hair.jpg"}]]></GagData>
+        <GagHandler>doubleimagequestion</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>5</GagId>
+        <Category>Yume 2kki</Category>
         <PointValue>100</PointValue>
         <gagType>gags/html/imagequestion.html</gagType>
         <JsFile>gags/js/question.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Whats the name given to this juggling pattern? <br/><span class = 'delete-at-gag-state-1'>_____ _____</span>", "Answer": "Yummy apple.", "Image": "static/images/yummy apple.gif"}]]></GagData>
-        <GagHandler>imagequestion</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>4</GagId>
-        <Category>Juggling Simulator</Category>
-        <PointValue>200</PointValue>
-        <gagType>gags/html/imagequestion.html</gagType>
-        <JsFile>gags/js/question.js</JsFile>
-        <ControlType>widgets/html/buzzer.html</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Whats the name given to this juggling pattern? <br/><span class = 'delete-at-gag-state-1'>_ ____ _______</span>", "Answer": "I love bowling.", "Image": "static/images/i love bowling.gif"}]]></GagData>
-        <GagHandler>imagequestion</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>5</GagId>
-        <Category>Juggling Simulator</Category>
-        <PointValue>300</PointValue>
-        <gagType>gags/html/imagequestion.html</gagType>
-        <JsFile>gags/js/question.js</JsFile>
-        <ControlType>widgets/html/buzzer.html</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Whats the name given to this juggling pattern? <br/><span class = 'delete-at-gag-state-1'>_ _____'__ ___ __ ___ _____ _____</span>", "Answer": "I should've put on the wrist strap.", "Image": "static/images/i shouldve put on the wrist strap.gif"}]]></GagData>
+        <GagData><![CDATA[{ "Question": "What is the name of this area in Yume 2kki?", "Answer": "Circus", "Image": "static/images/circus.png" }]]></GagData>
         <GagHandler>imagequestion</GagHandler>
         <IsHidden>false</IsHidden>
     </Gag>
     <Gag>
         <GagId>6</GagId>
-        <Category>Yume Nikki</Category>
+        <Category>Yume 2kki</Category>
         <PointValue>200</PointValue>
-        <gagType>gags/html/catch.html</gagType>
-        <JsFile>gags/js/catch.js</JsFile>
-        <ControlType>none</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "what?"}]]></GagData>
-        <GagHandler>default</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>7</GagId>
-        <Category>Yume Nikki</Category>
-        <PointValue>100</PointValue>
         <gagType>gags/html/imagequestion.html</gagType>
         <JsFile>gags/js/question.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Where is this?", "Answer": "Sewers", "Image": "static/images/sewers.png" }]]></GagData>
+        <GagData><![CDATA[{ "Question": "This mint-colored town is known for it's beautiful walkways and scenic views (in yume 2kki)", "Answer": "Mint Town", "Image": "static/images/minttown.png" }]]></GagData>
+        <GagHandler>imagequestion</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>7</GagId>
+        <Category>Yume 2kki</Category>
+        <PointValue>300</PointValue>
+        <gagType>gags/html/imagequestion.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "How bad am I at golf?", "Answer": "Very", "Image": "static/images/golf.png" }]]></GagData>
         <GagHandler>imagequestion</GagHandler>
         <IsHidden>false</IsHidden>
     </Gag>
     <Gag>
         <GagId>8</GagId>
-        <Category>Yume Nikki</Category>
-        <PointValue>300</PointValue>
-        <gagType>gags/html/imagequestion.html</gagType>
+        <Category>Yume 2kki</Category>
+        <PointValue>400</PointValue>
+        <gagType>gags/html/question.html</gagType>
         <JsFile>gags/js/question.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Where is this?", "Answer": "The Pink Sea", "Image": "static/images/pinksea.png" }]]></GagData>
-        <GagHandler>imagequestion</GagHandler>
+        <GagData><![CDATA[{ "Question": "What is the pun in Yume 2kki's name?", "Answer": "Two in japanese is pronounced Ni, so the game is still called yume nikki" }]]></GagData>
+        <GagHandler>question</GagHandler>
         <IsHidden>false</IsHidden>
     </Gag>
     <Gag>
         <GagId>9</GagId>
-        <Category>Yume Nikki</Category>
-        <PointValue>400</PointValue>
+        <Category>Yume 2kki</Category>
+        <PointValue>500</PointValue>
         <gagType>gags/html/imagequestion.html</gagType>
         <JsFile>gags/js/question.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "What is her name?", "Answer": "Madotsuki", "Image": "static/images/madoexclamationpoint.jpg" }]]></GagData>
+        <GagData><![CDATA[{ "Question": "Who is this guy?", "Answer": "Dave", "Image": "static/images/Davespector.png" }]]></GagData>
         <GagHandler>imagequestion</GagHandler>
         <IsHidden>false</IsHidden>
     </Gag>
     <Gag>
         <GagId>10</GagId>
-        <Category>Train Jumpscare</Category>
+        <Category>Trade in the Indian ocean</Category>
         <PointValue>100</PointValue>
-        <gagType>gags/html/train jumpscare.html</gagType>
-        <JsFile>gags/js/train jumpscare.js</JsFile>
+        <gagType>gags/html/question.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "In 1896, a film of a train coming at the camera named L'arrivée d'un train en gare de La Ciotat was shown in Lyon, France. Is it true or false that people were 'scared of the train' as it came towards them?", "Answer": "False", "Image": "static/images/train.png" }]]></GagData>
-        <GagHandler>imagequestion</GagHandler>
+        <GagData><![CDATA[{ "Question": "Automatic Win", "Answer": "Yes" }]]></GagData>
+        <GagHandler>question</GagHandler>
         <IsHidden>false</IsHidden>
     </Gag>
     <Gag>
         <GagId>11</GagId>
-        <Category>Train Jumpscare</Category>
-        <PointValue>200</PointValue>
-        <gagType>gags/html/train jumpscare.html</gagType>
-        <JsFile>gags/js/train jumpscare.js</JsFile>
-        <ControlType>widgets/html/buzzer.html</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Why won't a train conductor tell you how many derailments they've caused?", "Answer": "It's hard to keep track.", "Image": "static/images/detailment.jpg" }]]></GagData>
-        <GagHandler>imagequestion</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>12</GagId>
-        <Category>Train Jumpscare</Category>
-        <PointValue>300</PointValue>
-        <gagType>gags/html/train jumpscare.html</gagType>
-        <JsFile>gags/js/train jumpscare.js</JsFile>
-        <ControlType>widgets/html/buzzer.html</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "In 1866, an O&M train headed out of which U.S. town was the first to have a train robbery occur?", "Answer": "Seymour, Indiana", "Image": "static/images/seymour.jpg" }]]></GagData>
-        <GagHandler>imagequestion</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>13</GagId>
-        <Category>Train Jumpscare</Category>
-        <PointValue>400</PointValue>
-        <gagType>gags/html/train jumpscare.html</gagType>
-        <JsFile>gags/js/train jumpscare.js</JsFile>
-        <ControlType>widgets/html/buzzer.html</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Today, this device used to connect two train cars together is typically of the Janney clasped hands design.", "Answer": "Coupling", "Image": "static/images/coupling.jpg" }]]></GagData>
-        <GagHandler>imagequestion</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>14</GagId>
-        <Category>Train Jumpscare</Category>
-        <PointValue>500</PointValue>
-        <gagType>gags/html/train jumpscare.html</gagType>
-        <JsFile>gags/js/train jumpscare.js</JsFile>
-        <ControlType>widgets/html/buzzer.html</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "How does a train fuel injector work?", "Answer": "idk", "Image": "static/images/huh.jpg" }]]></GagData>
-        <GagHandler>imagequestion</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>15</GagId>
-        <Category>Category 3</Category>
+        <Category>Trade in the Indian ocean</Category>
         <PointValue>200</PointValue>
         <gagType>gags/html/question.html</gagType>
         <JsFile>gags/js/question.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Name a red food.", "Answer": "Red Onion."}]]></GagData>
+        <GagData><![CDATA[{ "Question": "Automatic Win", "Answer": "Yes" }]]></GagData>
+        <GagHandler>question</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>12</GagId>
+        <Category>Trade in the Indian ocean</Category>
+        <PointValue>300</PointValue>
+        <gagType>gags/html/question.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "Automatic Loss", "Answer": "Yes" }]]></GagData>
+        <GagHandler>question</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>13</GagId>
+        <Category>Trade in the Indian ocean</Category>
+        <PointValue>400</PointValue>
+        <gagType>gags/html/question.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "Automatic Loss", "Answer": "Yes" }]]></GagData>
+        <GagHandler>question</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>14</GagId>
+        <Category>Trade in the Indian ocean</Category>
+        <PointValue>500</PointValue>
+        <gagType>gags/html/question.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "Automatic Loss", "Answer": "Yes" }]]></GagData>
+        <GagHandler>question</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>15</GagId>
+        <Category>Category 4</Category>
+        <PointValue>100</PointValue>
+        <gagType>gags/html/question.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "Are computers good at swimming?", "Answer": "No" }]]></GagData>
         <GagHandler>question</GagHandler>
         <IsHidden>false</IsHidden>
     </Gag>
     <Gag>
         <GagId>16</GagId>
-        <Category>Ancient Chinese Wisdom</Category>
-        <PointValue>100</PointValue>
+        <Category>Category 4</Category>
+        <PointValue>200</PointValue>
         <gagType>gags/html/question.html</gagType>
         <JsFile>gags/js/question.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "According to the Art of War, what is the best way to win a battle?.", "Answer": "The greatest victory is that which requires no battle. <br/>― Sun Tzu, The Art of War.<br/> Not fighting."}]]></GagData>
+        <GagData><![CDATA[{ "Question": "Who is the main character of the first Donkey Kong game", "Answer": "Donkey Kong" }]]></GagData>
         <GagHandler>question</GagHandler>
         <IsHidden>false</IsHidden>
     </Gag>
     <Gag>
         <GagId>17</GagId>
-        <Category>Ancient Chinese Wisdom</Category>
-        <PointValue>200</PointValue>
+        <Category>Category 4</Category>
+        <PointValue>300</PointValue>
         <gagType>gags/html/question.html</gagType>
         <JsFile>gags/js/question.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "According to the Art of War, if your opponent is a natural leader what is the best way to defeat them?", "Answer": "If your opponent is of choleric temper,  seek to irritate him.  Pretend to be weak, that he may grow arrogant. <br/>― Sun Tzu, The Art of War.<br/> Being annoying."}]]></GagData>
+        <GagData><![CDATA[{ "Question": "Guess a number from 2-7", "Answer": "Four" }]]></GagData>
         <GagHandler>question</GagHandler>
         <IsHidden>false</IsHidden>
     </Gag>
     <Gag>
         <GagId>18</GagId>
-        <Category>Ancient Chinese Wisdom</Category>
-        <PointValue>500</PointValue>
+        <Category>Category 4</Category>
+        <PointValue>400</PointValue>
         <gagType>gags/html/question.html</gagType>
         <JsFile>gags/js/question.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Why is there an Ancient Chinese Wisdom category?", "Answer": "mystify, mislead, and surprise the enemy <br/>― Sun Tzu, The Art of War.<br/> Because Sun Tzu says its a good idea."}]]></GagData>
+        <GagData><![CDATA[{ "Question": "What is the moon made of?", "Answer": "Rocks" }]]></GagData>
         <GagHandler>question</GagHandler>
         <IsHidden>false</IsHidden>
     </Gag>
     <Gag>
         <GagId>19</GagId>
-        <Category>Ancient Chinese Wisdom</Category>
-        <PointValue>300</PointValue>
+        <Category>Category 4</Category>
+        <PointValue>500</PointValue>
         <gagType>gags/html/question.html</gagType>
         <JsFile>gags/js/question.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "According to the Art of War, how many primary colors are there?", "Answer": "There are not more than five primary colors  (blue, yellow,  red, white, and black), yet in combination they produce more hues than can ever been seen. <br/>― Sun Tzu, The Art of War.<br/> Five."}]]></GagData>
+        <GagData><![CDATA[{ "Question": "What is the best color?", "Answer": "Bisque" }]]></GagData>
         <GagHandler>question</GagHandler>
         <IsHidden>false</IsHidden>
     </Gag>
     <Gag>
         <GagId>20</GagId>
-        <Category>Ancient Chinese Wisdom</Category>
-        <PointValue>400</PointValue>
-        <gagType>gags/html/question.html</gagType>
+        <Category>Gromit Mug Mug</Category>
+        <PointValue>100</PointValue>
+        <gagType>gags/html/imagequestion.html</gagType>
         <JsFile>gags/js/question.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "According to the Art of War, First person to buzz in wins?", "Answer": "Thus, though we have heard of stupid haste in war, cleverness has never been seen associated with long delays. <br/>― Sun Tzu, The Art of War.<br/> Actually it's the second person who wins."}]]></GagData>
-        <GagHandler>question</GagHandler>
+        <GagData><![CDATA[{ "Question": "What is this?", "Answer": "Gromit Mug Mug", "Image": "static/images/gromitmugmug.jpg" }]]></GagData>
+        <GagHandler>imagequestion</GagHandler>
         <IsHidden>false</IsHidden>
     </Gag>
     <Gag>
         <GagId>21</GagId>
-        <Category>Category 3</Category>
-        <PointValue>300</PointValue>
-        <gagType>gags/html/question.html</gagType>
+        <Category>Gromit Mug Mug</Category>
+        <PointValue>200</PointValue>
+        <gagType>gags/html/imagequestion.html</gagType>
         <JsFile>gags/js/question.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Automatic win.", "Answer": "No."}]]></GagData>
-        <GagHandler>question</GagHandler>
+        <GagData><![CDATA[{ "Question": "What is this?", "Answer": "Gromit Mug Mugs mug", "Image": "static/images/gromitmugmugsmug.png" }]]></GagData>
+        <GagHandler>imagequestion</GagHandler>
         <IsHidden>false</IsHidden>
     </Gag>
     <Gag>
         <GagId>22</GagId>
-        <Category>Category 3</Category>
-        <PointValue>400</PointValue>
-        <gagType>gags/html/question.html</gagType>
+        <Category>Gromit Mug Mug</Category>
+        <PointValue>300</PointValue>
+        <gagType>gags/html/imagequestion.html</gagType>
         <JsFile>gags/js/question.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "What is 76 * 45?", "Answer": "Math."}]]></GagData>
-        <GagHandler>question</GagHandler>
+        <GagData><![CDATA[{ "Question": "What is this?.", "Answer": "Gromit Mug Mug Mug Mugs Grommit Mug", "Image": "static/images/gromitceptionone.png" }]]></GagData>
+        <GagHandler>imagequestion</GagHandler>
         <IsHidden>false</IsHidden>
     </Gag>
     <Gag>
         <GagId>23</GagId>
-        <Category>Category 3</Category>
-        <PointValue>500</PointValue>
-        <gagType>gags/html/question.html</gagType>
+        <Category>Gromit Mug Mug</Category>
+        <PointValue>400</PointValue>
+        <gagType>gags/html/imagequestion.html</gagType>
         <JsFile>gags/js/question.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Assume that there is a trolley going down a track. You can push a lever, but it doesn't do anything. Do you pull it?", "Answer": "No, you can push it."}]]></GagData>
-        <GagHandler>question</GagHandler>
+        <GagData><![CDATA[{ "Question": "What is this?.", "Answer": "Gromit Mug Mug Mug Grommets Grommit Mug", "Image": "static/images/gromitceptiontwo.png" }]]></GagData>
+        <GagHandler>imagequestion</GagHandler>
         <IsHidden>false</IsHidden>
     </Gag>
     <Gag>
         <GagId>24</GagId>
-        <Category>Double Trouble</Category>
-        <PointValue>100</PointValue>
-        <gagType>gags/html/double geo party.html</gagType>
-        <JsFile>gags/js/double question.js</JsFile>
-        <ControlType>widgets/html/buzzer.html</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "What do you think of this game so far?", "Answer": "It rocks.", "Daily": "Daily Rubble"}]]></GagData>
-        <GagHandler>doublequestion</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>25</GagId>
-        <Category>Double Trouble</Category>
-        <PointValue>200</PointValue>
-        <gagType>gags/html/double geo party image.html</gagType>
-        <JsFile>gags/js/double question.js</JsFile>
-        <ControlType>widgets/html/buzzer.html</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "How many ducks are in this image?", "Answer": "2", "Daily": "Daily Bubble", "Image": "static/images/bubble.png"}]]></GagData>
-        <GagHandler>doubleimagequestion</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>26</GagId>
-        <Category>Double Trouble</Category>
-        <PointValue>300</PointValue>
-        <gagType>gags/html/double geo party image.html</gagType>
-        <JsFile>gags/js/double question.js</JsFile>
-        <ControlType>widgets/html/buzzer.html</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Captured by the hubble telescope, this picture depicts a cloud of hydrogen gas that will eventually form this heavenly body.", "Answer": "Star", "Daily": "Daily Hubble", "Image": "static/images/hubble.jpg"}]]></GagData>
-        <GagHandler>doubleimagequestion</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>27</GagId>
-        <Category>Double Trouble</Category>
-        <PointValue>400</PointValue>
-        <gagType>gags/html/double geo party.html</gagType>
-        <JsFile>gags/js/double question.js</JsFile>
-        <ControlType>widgets/html/buzzer.html</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "What the heck does pubble mean?", "Answer": "Fat or plump", "Daily": "Daily Pubble"}]]></GagData>
-        <GagHandler>doublequestion</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>28</GagId>
-        <Category>Double Trouble</Category>
-        <PointValue>500</PointValue>
-        <gagType>gags/html/double geo party.html</gagType>
-        <JsFile>gags/js/double question.js</JsFile>
-        <ControlType>widgets/html/buzzer.html</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "The coastal city of Setúbal is world-famous for it's sweet Moscatel dessert wine, made from this type of fruit.", "Answer": "Grape", "Daily": "Daily Setúbal"}]]></GagData>
-        <GagHandler>doublequestion</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>29</GagId>
-        <Category>Stuff People ask at Home Depot</Category>
-        <PointValue>500</PointValue>
-        <gagType>gags/html/question.html</gagType>
-        <JsFile>gags/js/question.js</JsFile>
-        <ControlType>widgets/html/buzzer.html</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Can you help me find the thing, it goes inside the other thing. When asked any question, she answered that she didn't know. What was she looking for?", "Answer": "Window weatherstripping."}]]></GagData>
-        <GagHandler>question</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>30</GagId>
-        <Category>Stuff People ask at Home Depot</Category>
-        <PointValue>100</PointValue>
-        <gagType>gags/html/question.html</gagType>
-        <JsFile>gags/js/question.js</JsFile>
-        <ControlType>widgets/html/buzzer.html</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "The most commonly asked question at home depot, people need much help navigating to this room.", "Answer": "Where is the bathroom?"}]]></GagData>
-        <GagHandler>question</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>31</GagId>
-        <Category>Stuff People ask at Home Depot</Category>
-        <PointValue>200</PointValue>
-        <gagType>gags/html/question.html</gagType>
-        <JsFile>gags/js/question.js</JsFile>
-        <ControlType>widgets/html/buzzer.html</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Customer approached a co-worker and yelled at him after picking up a two-by-four and said it was the wrong size. Why?", "Answer": "The lumber is at it's nominal size."}]]></GagData>
-        <GagHandler>question</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>32</GagId>
-        <Category>Stuff People ask at Home Depot</Category>
-        <PointValue>300</PointValue>
-        <gagType>gags/html/question.html</gagType>
-        <JsFile>gags/js/question.js</JsFile>
-        <ControlType>widgets/html/buzzer.html</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "A customer asked a part for this object, noting only after much questioning that it was hand-constructed in the 1800s and is used to hold bungee cords.", "Answer": "Bed. (she thought it was a standard part)"}]]></GagData>
-        <GagHandler>question</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>33</GagId>
-        <Category>Stuff People ask at Home Depot</Category>
-        <PointValue>400</PointValue>
-        <gagType>gags/html/question.html</gagType>
-        <JsFile>gags/js/question.js</JsFile>
-        <ControlType>widgets/html/buzzer.html</ControlType>
-        <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Los clientes clavan tablas entre sí utilizando este objeto.", "Answer": "Nails."}]]></GagData>
-        <GagHandler>question</GagHandler>
-        <IsHidden>false</IsHidden>
-    </Gag>
-    <Gag>
-        <GagId>34</GagId>
-        <Category>Yume Nikki</Category>
+        <Category>Gromit Mug Mug</Category>
         <PointValue>500</PointValue>
         <gagType>gags/html/imagequestion.html</gagType>
         <JsFile>gags/js/question.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "A name that means you are allowed to do what is in the image.", "Answer": "Yume Nikki</br> (You may knee key)", "Image": "static/images/kneekey.png" }]]></GagData>
+        <GagData><![CDATA[{ "Question": "What is this?.", "Answer": "Lendip", "Image": "static/images/lendip.png" }]]></GagData>
         <GagHandler>imagequestion</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>25</GagId>
+        <Category>Egg</Category>
+        <PointValue>100</PointValue>
+        <gagType>gags/html/question.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "Why did the egg refuse to pirate software?", "Answer": "Because then it would be cracked." }]]></GagData>
+        <GagHandler>question</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>26</GagId>
+        <Category>Egg</Category>
+        <PointValue>200</PointValue>
+        <gagType>gags/html/question.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "If an egg wanted to pass a hidden message, it would encrypt the data, also known as this", "Answer": "Scrambling." }]]></GagData>
+        <GagHandler>question</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>27</GagId>
+        <Category>Egg</Category>
+        <PointValue>300</PointValue>
+        <gagType>gags/html/question.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "Traditional chefs hats vary in the number of folds they have, with a one hundred pleated hat representing this accomplishment.", "Answer": "Knowing one hundred ways to cook an egg." }]]></GagData>
+        <GagHandler>question</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>28</GagId>
+        <Category>Egg</Category>
+        <PointValue>400</PointValue>
+        <gagType>gags/html/question.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "An egg trading in tree people from the lord of the rings, also known as this?", "Answer": "Egg sell ent." }]]></GagData>
+        <GagHandler>question</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>29</GagId>
+        <Category>Egg</Category>
+        <PointValue>500</PointValue>
+        <gagType>gags/html/imagequestion.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "You've recieved an egg.", "Answer": "Huh? There's nobody there?", "Image": "static/images/tree.gif" }]]></GagData>
+        <GagHandler>imagequestion</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>30</GagId>
+        <Category>Properly Translated Text</Category>
+        <PointValue>100</PointValue>
+        <gagType>gags/html/question.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "What was the original text: <br/>Horse", "Answer": "Horse" }]]></GagData>
+        <GagHandler>question</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>31</GagId>
+        <Category>Properly Translated Text</Category>
+        <PointValue>200</PointValue>
+        <gagType>gags/html/question.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "What was the original text: <br/>Canada will exist", "Answer": "Grommit mug mug" }]]></GagData>
+        <GagHandler>question</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>32</GagId>
+        <Category>Properly Translated Text</Category>
+        <PointValue>300</PointValue>
+        <gagType>gags/html/question.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "What was the original text: <br/>You can't fly with the law of the wind.", "Answer": "According to all known laws of aviation, a bee should not be able to fly." }]]></GagData>
+        <GagHandler>question</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>33</GagId>
+        <Category>Properly Translated Text</Category>
+        <PointValue>400</PointValue>
+        <gagType>gags/html/question.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "What was the original text: <br/>They are planning a party", "Answer": "You've recieved an egg" }]]></GagData>
+        <GagHandler>question</GagHandler>
+        <IsHidden>false</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>34</GagId>
+        <Category>Properly Translated Text</Category>
+        <PointValue>500</PointValue>
+        <gagType>gags/html/question.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>widgets/html/buzzer.html</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "What was the original text: <br/>Love is a wonderful thing.", "Answer": "Triangles are cool." }]]></GagData>
+        <GagHandler>question</GagHandler>
         <IsHidden>false</IsHidden>
     </Gag>
     <Gag>
@@ -428,7 +428,19 @@
         <JsFile>gags/js/question.js</JsFile>
         <ControlType>widgets/html/buzzer.html</ControlType>
         <ControlJS>widgets/js/buzzer.js</ControlJS>
-        <GagData><![CDATA[{ "Question": "Whats the point of this?", "Answer": "1000" }]]></GagData>
+        <GagData><![CDATA[{ "Question": "Where is Madotsuki?", "Answer": "Lendip!" }]]></GagData>
+        <GagHandler>question</GagHandler>
+        <IsHidden>true</IsHidden>
+    </Gag>
+    <Gag>
+        <GagId>36</GagId>
+        <Category>Ellie Question</Category>
+        <PointValue>2000000000</PointValue>
+        <gagType>gags/html/question.html</gagType>
+        <JsFile>gags/js/question.js</JsFile>
+        <ControlType>none</ControlType>
+        <ControlJS>widgets/js/buzzer.js</ControlJS>
+        <GagData><![CDATA[{ "Question": "How many months are in a year?", "Answer": "12" }]]></GagData>
         <GagHandler>question</GagHandler>
         <IsHidden>true</IsHidden>
     </Gag>

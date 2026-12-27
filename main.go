@@ -648,7 +648,7 @@ func getGagJS(w http.ResponseWriter, req *http.Request) {
 }
 
 func main() {
-
+	fmt.Print("Starting Server...\n")
 	mux := http.NewServeMux() //serves da pages
 
 	fs := http.FileServerFS(os.DirFS("static")) //fileserver
@@ -674,6 +674,7 @@ func main() {
 	mux.Handle("/gagpage", ensureSession(http.HandlerFunc(getGag)))
 	mux.Handle("/changerole", ensureSession(http.HandlerFunc(playerChangeRole)))
 	mux.Handle("/gamestate", ensureSession(http.HandlerFunc(getGameState)))
+	fmt.Print("Server ready (Probably)")
 	http.ListenAndServe(":8090", mux)
 
 }
